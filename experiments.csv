@@ -1,0 +1,5 @@
+name,arch,mode,lr,epochs,aug,unfreeze_at,patience,epochs_run,best_epoch,val_loss,val_acc,val_macro_f1,train_sec
+baseline,resnet18,head,0.001,10,False,,,10,10,0.1932,0.9292,0.929,77.2
+head_aug,resnet18,head,0.001,10,True,,,10,10,0.1895,0.9292,0.929,68.6
+all_aug,resnet18,all,0.0001,10,True,,,10,10,0.221,0.9646,0.9646,186.8
+gradual_aug,resnet18,gradual,0.001,10,True,4.0,,10,10,0.1716,0.9558,0.9559,169.2

@@ -1,0 +1,11 @@
+rank,filename,true,pred,p_true,p_pred,correct,why
+1,staffordshire_bull_terrier_133.jpg,staffordshire_bull_terrier,american_bulldog,0.1748,0.8186,False,"качество — свет из окна оставил тёмную половину головы в тени. На морде легче различить чёрно-белый рисунок, чем форму скул."
+2,staffordshire_bull_terrier_190.jpg,staffordshire_bull_terrier,american_bulldog,0.2454,0.6654,False,"похожие породы — крупный план в профиль, короткая белая шерсть и чёрное пятно вокруг глаза. Масштаб корпуса по такому портрету определить трудно."
+3,staffordshire_bull_terrier_97.jpg,staffordshire_bull_terrier,american_bulldog,0.3405,0.6158,False,похожие породы — белая собака снята спереди. Широкая грудь и массивные передние лапы напоминают американского бульдога.
+4,staffordshire_bull_terrier_78.jpg,staffordshire_bull_terrier,american_bulldog,0.3575,0.5278,False,"сцена — лежащая собака занимает узкую полосу кадра среди травы. Голова на снимке мала, а поза скрывает высоту в холке."
+5,Persian_126.jpg,Persian,Persian,0.4804,0.4804,True,"нетипичный вид — рыжая кошка полулежит, подняв переднюю лапу к морде. Длинная шерсть скрывает границу между щекой и лапой."
+6,staffordshire_bull_terrier_29.jpg,staffordshire_bull_terrier,staffordshire_bull_terrier,0.4858,0.4858,True,сцена — собака бежит вдалеке по тропе. На голову приходится небольшая часть вертикального кадра.
+7,american_bulldog_64.jpg,american_bulldog,american_bulldog,0.5358,0.5358,True,"нетипичный вид — бульдог лежит, прижав щёку к опоре. Складки на шее и прижатая морда меняют видимый профиль."
+8,staffordshire_bull_terrier_62.jpg,staffordshire_bull_terrier,staffordshire_bull_terrier,0.5447,0.5447,True,"нетипичный вид — съёмка снизу, голова поднята и пасть открыта. Нижняя челюсть и грудь выглядят крупными относительно корпуса."
+9,american_bulldog_67.jpg,american_bulldog,american_bulldog,0.5717,0.5717,True,"качество — морда стоящей на настиле собаки в тени, спина освещена сбоку. На расстоянии детали носа и глаз слабо различимы."
+10,staffordshire_bull_terrier_17.jpg,staffordshire_bull_terrier,staffordshire_bull_terrier,0.5838,0.5838,True,"похожие породы — широкая белая морда, чёрные уши и пятнистая короткая шерсть встречаются и у американских бульдогов."
